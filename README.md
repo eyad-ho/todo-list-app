@@ -1,0 +1,2 @@
+# todo-list-app
+A simple task manager built with HTML, CSS, and JavaScript
